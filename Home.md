@@ -2,4 +2,4 @@ Módulo de Mesas para Restaurante
 ================================
 
 - [Modelos]()
-- [Recursos]()
+- [Recursos](https://github.com/aculquicondor/restaurante_mesas/wiki/Recursos)
