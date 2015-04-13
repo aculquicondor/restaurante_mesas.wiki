@@ -1,3 +1,4 @@
+- [Symfony Quick tour](http://symfony.com/doc/current/quick_tour/the_big_picture.html)
 - [FOSRestBundle Github](https://github.com/FriendsOfSymfony/FOSRestBundle)
 - [Presentación RESTing with Symfony](http://friendsofsymfony.github.io/slides/resting-with-symfony2.html)
 - [Documentación de FOSRestBundle](http://symfony.com/doc/current/bundles/FOSRestBundle/index.html)
