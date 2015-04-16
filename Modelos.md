@@ -1,4 +1,20 @@
 ## Mesa
 
-- Número
+- Id
+- Disponibilidad
+- Tiempo de ocupación
 - Capacidad
+
+## Cliente
+
+- Id
+- Dni
+- Ruc
+- Nombre
+- Dirección
+
+## Reserva
+
+- Id
+- Mesas
+- Cliente
