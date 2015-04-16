@@ -18,3 +18,5 @@
 - Id
 - Mesas
 - Cliente
+- Fecha
+- Tiempo estimando
