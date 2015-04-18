@@ -1,10 +1,10 @@
-## Mesa
+`## Mesa
 
 - `Id`
 - `Disponibilidad`
 - `Tiempo de ocupación`
 - `Capacidad`
-
+`
 ## Cliente
 
 - `Id`
