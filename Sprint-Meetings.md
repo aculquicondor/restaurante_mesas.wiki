@@ -1,7 +1,7 @@
 ## 11-04-2015 al 17-04-2015
 
 ### Objetivo
-Implementar Modelos como Documentos de MongoDB
+Implementar el modelo de datos y las entidades principales del módulo de mesas.
 
 ### Se alcanzó
 
@@ -17,3 +17,12 @@ Implementar Modelos como Documentos de MongoDB
 
 - Documentar los modelos
 - Hacer estimados de desarrollo
+
+## 18-04-2015 al 24-04-2015
+
+### Objetivo
+
+- Crear las pruebas de unidad para todas las entidades de nuestro módulo creadas hasta el momento.
+- Crear el repositorio con los métodos adicionales que se requieran para cada una de las entidades.
+- Documentar las entidades que corresponden a nuestro módulo.
+- Integrar componentes (bundles) de REST y gestión de usuarios y autenticación.
