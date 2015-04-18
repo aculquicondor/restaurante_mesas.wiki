@@ -20,3 +20,8 @@
 - Cliente
 - Fecha
 - Tiempo estimando
+
+## Ítem Orden
+
+- Ítem carta
+- Observaciones
