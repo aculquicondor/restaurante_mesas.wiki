@@ -1,6 +1,6 @@
 ## Mesa
 
-- Id
+- `Id`
 - Disponibilidad
 - Tiempo de ocupación
 - Capacidad
