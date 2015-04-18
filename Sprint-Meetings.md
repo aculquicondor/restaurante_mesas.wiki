@@ -6,6 +6,7 @@ Implementar Modelos como Documentos de MongoDB
 ### Se alcanzó
 
 - Se implementó los modelos `Order`, `OrderItem`, `MenuItem`, `Reservation`, `Store`, `Table`.
+- Se integró Doctrine ODM
 
 ### Se debe continuar haciendo
 
