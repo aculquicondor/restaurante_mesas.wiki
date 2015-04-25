@@ -1,10 +1,6 @@
 
 #	Restaurante
 
-- A continuación enumeraremos los campos por los cuales estaremos agrupando las distintas entidades que se trabajaran durante el desarrollo del proyecto.
-- Dentro de los campos estaremos listando las distintas tablas (Entidades) dentro de los cuales listaremos los atributos que contienen cada una, además los campos sombreados señalaran la forma de como están implementadas en nuestro proyecto.
-
-
 ## 1. Caja
 
 ### Cliente (` Client `)
