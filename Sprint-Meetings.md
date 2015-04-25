@@ -26,3 +26,18 @@ Implementar el modelo de datos y las entidades principales del módulo de mesas.
 - Crear el repositorio con los métodos adicionales que se requieran para cada una de las entidades.
 - Documentar las entidades que corresponden a nuestro módulo.
 - Integrar componentes (bundles) de REST y gestión de usuarios y autenticación.
+
+### Se alcanzó
+
+- Se implementó el componente de usuarios.
+- Se documento las entidades que corresponden a nuestro módulo.
+
+### Se debe continuar haciendo
+
+- Comunicación a través de la plataforma de Github, referenciando donde se resuelve cada issue.
+- Apoyarnos en la familiarización con los componentes del framework que estamos empleando: pruebas de unidad, etc.
+
+### Se debe comenzar a hacer
+
+- Mejorar los estimados de desarrollo para las actividades de implementación, incluir tiempo de aprendizaje.
+
