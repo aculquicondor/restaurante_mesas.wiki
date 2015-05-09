@@ -24,7 +24,7 @@
 
 - Id  (` id `)
 - Nombre  (` name `)
-- Disponible  (` availble `)
+- Disponible  (` available `)
 - Precio  (` price `)
 
 ### Orden (` Order `)
@@ -58,6 +58,6 @@
 ### Mesa (` Table `)
 
 - Id (` id `)
-- Disponibilidad (` avaiable `)
+- Disponibilidad (` available `)
 - Tiempo de ocupación (` occupation_time `)
 - Capacidad (` capacity `)
