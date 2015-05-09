@@ -41,3 +41,24 @@ Implementar el modelo de datos y las entidades principales del módulo de mesas.
 
 - Mejorar los estimados de desarrollo para las actividades de implementación, incluir tiempo de aprendizaje.
 
+## 02-05-2015 al 09-05-2015
+
+### Objetivo
+
+- Completar pruebas de unidad para entidades y repositorios empleando la base de datos de "testing".
+- Implementar interfaces REST para entidades principales de aplicación.
+
+### Se alcanzó
+
+- Se implementó todas las interfaces REST a excepción de una (Order)
+- Se crearon las pruebas de unidad para los servicios.
+
+### Se debe continuar haciendo
+
+- Comunicación a través de la plataforma de Github, referenciando donde se resuelve cada issue.
+- Apoyarnos en la familiarización con los componentes del framework que estamos empleando: pruebas de unidad, etc.
+- Esquema de Sprint Meeting para nuestras reuniones en la semana.
+
+### Se debe comenzar a hacer
+
+- Mejorar el cumplimiento de las actividades del sprint.
