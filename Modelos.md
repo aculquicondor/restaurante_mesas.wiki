@@ -31,6 +31,7 @@
 
 - Id (` id `)
 - Fecha (` date `)
+- Activa (` active `)
 - Items de órdenes (` orderItems `)
 - Encargado de la mesa (` employee `)
 - Mesa (` table `)
