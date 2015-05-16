@@ -31,7 +31,7 @@
 
 - Id (` id `)
 - Fecha (` date `)
-- Items de ordenes (` orderItems `)
+- Items de órdenes (` orderItems `)
 - Encargado de la mesa (` employee `)
 - Mesa (` table `)
 
@@ -46,8 +46,7 @@
 - Id (` id `)
 - Mesas (` tables `)
 - Cliente (` client `)
-- Fecha (` date `)
-- Tiempo estimando (` estimated_time `)
+- Tiempo estimando de llegada (` estimatedArrivalTime `)
 
 ### Tienda (` Store `)
 
@@ -59,5 +58,5 @@
 
 - Id (` id `)
 - Disponibilidad (` available `)
-- Tiempo de ocupación (` occupation_time `)
+- Tiempo de ocupación (` occupationTime `)
 - Capacidad (` capacity `)
